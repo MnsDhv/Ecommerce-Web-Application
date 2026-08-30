@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monokart | Shop</title>
+  <link rel="stylesheet" href="assets/css/shop.css" />
+  <style>
+    :root {
+      --coffee: #4b3621;
+      --beige: #f5f5dc;
+      --cream: #fffdd0;
+      --brown-light: #a68c6d;
+      --shadow: rgba(0, 0, 0, 0.1);
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--beige);
+      color: #333;
+    }
+
+    .header {
+      background-color: var(--coffee);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .header input {
+      padding: 0.5rem;
+      border-radius: 5px;
+      border: none;
+      width: 200px;
+    }
+
+    .shop-container {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 1rem;
+      padding: 2rem;
+    }
+
+    .filters {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px var(--shadow);
+    }
+
+    .filters label,
+    .filters select {
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px var(--shadow);
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 1rem;
+    }
+
+    .product-info h4 {
+      margin: 0.5rem 0;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 1rem;
+    }
+
+    .buttons button {
+      padding: 0.5rem;
+      border: none;
+      background: var(--coffee);
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background 0.2s;
+    }
+
+    .buttons button:hover {
+      background: var(--brown-light);
+    }
+
+    @media (max-width: 768px) {
+      .shop-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Monokart</div>
+    <input type="text" id="search" placeholder="Search for products..." />
+  </header>
+
+  <main class="shop-container">
+    <aside class="filters">
+      <h3>Filters</h3>
+      <label>Gender:</label>
+      <select id="gender-filter">
+        <option value="all">All</option>
+        <option value="men">Men</option>
+        <option value="women">Women</option>
+      </select>
+      <label>Price:</label>
+      <select id="price-filter">
+        <option value="all">All</option>
+        <option value="low">Under ₹500</option>
+        <option value="mid">₹500 - ₹1000</option>
+        <option value="high">Above ₹1000</option>
+      </select>
+    </aside>
+
+    <section class="products" id="product-list">
+      <!-- JS will inject product cards here -->
+    </section>
+  </main>
+
+  <script>
+    const products = [
+      { id: 1, name: "Classic Men's Shirt", price: 699, gender: "men", image: "assets/images/shirt1.jpg" },
+      { id: 2, name: "Elegant Women's Dress", price: 1199, gender: "women", image: "assets/images/dress1.jpg" },
+      { id: 3, name: "Casual Unisex T-shirt", price: 499, gender: "men", image: "assets/images/tshirt1.jpg" },
+      { id: 4, name: "Women's Kurti", price: 899, gender: "women", image: "assets/images/kurti1.jpg" },
+    ];
+
+    const productList = document.getElementById("product-list");
+    const genderFilter = document.getElementById("gender-filter");
+    const priceFilter = document.getElementById("price-filter");
+    const searchInput = document.getElementById("search");
+
+    function renderProducts(filterGender = "all", filterPrice = "all", searchText = "") {
+      productList.innerHTML = "";
+      const filtered = products.filter(p => {
+        const genderMatch = filterGender === "all" || p.gender === filterGender;
+        const priceMatch =
+          filterPrice === "all" ||
+          (filterPrice === "low" && p.price < 500) ||
+          (filterPrice === "mid" && p.price >= 500 && p.price <= 1000) ||
+          (filterPrice === "high" && p.price > 1000);
+        const searchMatch = p.name.toLowerCase().includes(searchText.toLowerCase());
+        return genderMatch && priceMatch && searchMatch;
+      });
+
+      filtered.forEach(product => {
+        const card = document.createElement("div");
+        card.className = "product-card";
+        card.innerHTML = `
+          <img src="${product.image}" alt="${product.name}" />
+          <div class="product-info">
+            <h4>${product.name}</h4>
+            <p>₹${product.price}</p>
+            <div class="buttons">
+              <button onclick="addToCart(${product.id})">Add to Cart</button>
+              <button onclick="addToWishlist(${product.id})">Wishlist</button>
+            </div>
+          </div>
+        `;
+        productList.appendChild(card);
+      });
+    }
+
+    function addToCart(id) {
+      alert(`Product ${id} added to cart!`);
+    }
+
+    function addToWishlist(id) {
+      alert(`Product ${id} added to wishlist!`);
+    }
+
+    genderFilter.addEventListener("change", () => {
+      renderProducts(genderFilter.value, priceFilter.value, searchInput.value);
+    });
+
+    priceFilter.addEventListener("change", () => {
+      renderProducts(genderFilter.value, priceFilter.value, searchInput.value);
+    });
+
+    searchInput.addEventListener("input", () => {
+      renderProducts(genderFilter.value, priceFilter.value, searchInput.value);
+    });
+
+    // Initial render
+    renderProducts();
+  </script>
+</body>
+</html>

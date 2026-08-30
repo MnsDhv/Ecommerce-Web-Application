@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Monokart</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+     body{
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fefcf9;
+      color: #333;
+    }
+    header {
+      background-color: #4b2e2e;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .section h2 {
+      color: #4b2e2e;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    .section p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+    .highlight {
+      background-color: #f5eae1;
+      padding: 20px;
+      border-left: 5px solid #4b2e2e;
+      border-radius: 8px;
+      border-bottom: 5px;
+    }
+    p.p1{
+      color: #4b2e2e;
+
+    }
+    footer {
+      background-color: #4b2e2e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+   <div class="navbar">
+    <div class="logo">MonoKart
+
+    </div>
+
+    <div class="nav-links">
+      <a href="index.php">Home</a>
+      <a href="/myshop/all_product.php">Products</a>
+      <a href="ABOUT.html">About</a>
+      <a href="CONTACT.php">Contact</a>
+      <a href="Login-Register.html">LOGIN</a>
+  
+  <a href="cart.php">🛒 Cart</a>
+  <a href="checkout.php">💳 Checkout</a>
+    </div>
+
+    <div class="action-buttons">
+      
+  <div class="search-container">
+    <input type="text" placeholder="Search products...">
+    <i class=""></i>
+  </div>
+      <button class="cart-button" a href="/Cart.HTML">Cart</button>
+    </div>
+  </div>
+
+  <header>
+    <h1>About Monokart</h1>
+  </header>
+
+  <div class="section">
+    <h2>Who We Are</h2>
+    <p class="p1">Monokart is your one-stop online fashion store for premium clothing and lifestyle essentials. We bring you modern, stylish, and comfortable clothes for both men and women—crafted with care and curated with taste.</p>
+    
+    <div class="highlight">
+      <h2>Our Mission</h2>
+      <p class="p1">To revolutionize everyday fashion by providing high-quality apparel that is accessible, sustainable, and elegant—without compromising on style or affordability.</p>
+    </div>
+
+    <div class="highlight">
+      <h2>Our Vision</h2>
+      <p class="p1">To become the most trusted and loved fashion destination in India, known for design excellence, ethical sourcing, and exceptional customer experience.</p>
+    </div>
+
+    <div class="highlight">
+      <h2>Our Quality Promise</h2>
+      <p class="p1">Every Monokart product goes through stringent quality checks and is delivered with love. We believe in timeless designs, superior fabrics, and creating pieces that fit perfectly into your everyday life.</p>
+    </div>
+  </div>
+<footer style="background-color:#1e1e2f; color:#eee; font-family:'Segoe UI', sans-serif; padding:40px 20px 20px;">
+  <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:40px; max-width:1200px; margin:auto;">
+    
+    <div style="flex:1 1 200px;">
+      <h2 style="font-size:1.2rem; margin-bottom:10px; color:#00bcd4;">Monokart</h2>
+      <p style="font-size:14px; color:#aaa;">Your trusted fashion store</p>
+    </div>
+
+    <div style="flex:1 1 150px;">
+      <h4 style="font-size:1.2rem; margin-bottom:10px; color:#00bcd4;">Support</h4>
+      <ul style="list-style:none; padding:0; margin:0;">
+        <li style="margin-bottom:10px;"><a href="contact.php" style="color:#ccc; text-decoration:none; font-size:14px;">Contact Us</a></li>
+        <li style="margin-bottom:10px;"><a href="#" style="color:#ccc; text-decoration:none; font-size:14px;">Returns</a></li>
+        <li style="margin-bottom:10px;"><a href="#" style="color:#ccc; text-decoration:none; font-size:14px;">Shipping Info</a></li>
+      </ul>
+    </div>
+
+    <div style="flex:1 1 150px;">
+      <h4 style="font-size:1.2rem; margin-bottom:10px; color:#00bcd4;">Follow Us</h4>
+      <ul style="list-style:none; padding:0; margin:0;">
+        <li style="margin-bottom:10px;"><a href="#" style="color:#ccc; text-decoration:none; font-size:14px;">Instagram</a></li>
+        <li style="margin-bottom:10px;"><a href="#" style="color:#ccc; text-decoration:none; font-size:14px;">Facebook</a></li>
+        <li style="margin-bottom:10px;"><a href="#" style="color:#ccc; text-decoration:none; font-size:14px;">Twitter</a></li>
+      </ul>
+    </div>
+
+    <div style="flex:1 1 150px;">
+      <h4 style="font-size:1.2rem; margin-bottom:10px; color:#00bcd4;">Admin</h4>
+      <ul style="list-style:none; padding:0; margin:0;">
+        <li style="margin-bottom:10px;"><a href="admin_login.php" style="color:#ccc; text-decoration:none; font-size:14px;">👨‍💻 Admin Login</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div style="margin-top:30px; border-top:1px solid #333; text-align:center; padding:15px; font-size:14px; color:#aaa;">
+    <p>&copy; <?php echo date('Y'); ?> Monokart.in • All Rights Reserved</p>
+  </div>
+</footer>
+</body>
+</html>

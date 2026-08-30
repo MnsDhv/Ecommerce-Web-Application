@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{REQUEST_URI} ^/myshop/$
+RewriteRule ^$ index.php [R=301,L]
