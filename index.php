@@ -10,7 +10,7 @@ $result = mysqli_query($conn, $query);
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MyShop - Home</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
   <style>
     /* CSS for carousel */
     .carousel {
@@ -79,12 +79,12 @@ $result = mysqli_query($conn, $query);
     <p class="p1">Trendy, Comfortable & Affordable Clothing</p>
     <div class="carousel">
       <div class="carousel-images">
-        <img src="download (5).jpg" alt="Fashion 1">
-        <img src="img (2).jpg" alt="Fashion 2">
-        <img src="download (4) - Copy.jpg" alt="Fashion 3">
-        <img src="download (5).jpg" alt="Fashion 1">
-        <img src="img (2).jpg" alt="Fashion 2">
-        <img src="download (4) - Copy.jpg" alt="Fashion 3">
+        <img src="assets/images/carousel-image-1.jpg" alt="Fashion 1">
+        <img src="assets/images/carousel-image-2.jpg" alt="Fashion 2">
+        <img src="assets/images/carousel-image-3.jpg" alt="Fashion 3">
+        <img src="assets/images/carousel-image-1.jpg" alt="Fashion 1">
+        <img src="assets/images/carousel-image-2.jpg" alt="Fashion 2">
+        <img src="assets/images/carousel-image-3.jpg" alt="Fashion 3">
       </div>
       
       <div class="carousel-nav">
@@ -98,7 +98,7 @@ $result = mysqli_query($conn, $query);
 
   <section class="category-section">
     <div class="category-box small">
-      <img src="pic2.jpg" alt="Teen T's">
+      <img src="assets/images/category-box-img-1.jpg" alt="Teen T's">
       <div class="category-content">
         <div class="category-title">Teen T's</div>
         <div class="category-desc">Trendy styles with great comfort & quality.</div>
@@ -106,7 +106,7 @@ $result = mysqli_query($conn, $query);
     </div>
 
     <div class="category-box large">
-      <img src="pic3.jpg" alt="Glasses">
+      <img src="assets/images/category-box-img-2.jpg" alt="Glasses">
       <div class="category-content">
         <div class="category-title">Glasses</div>
         <div class="category-desc">Fashion-forward eyewear with premium quality.</div>
@@ -114,7 +114,7 @@ $result = mysqli_query($conn, $query);
     </div>
 
     <div class="category-box small">
-      <img src="pic5.jpg" alt="Bottoms">
+      <img src="assets/images/category-box-img-3.jpg" alt="Bottoms">
       <div class="category-content">
         <div class="category-title">Bottoms</div>
         <div class="category-desc">Comfortable and stylish bottoms for daily wear.</div>
@@ -122,7 +122,7 @@ $result = mysqli_query($conn, $query);
     </div>
 
     <div class="category-box large">
-      <img src="pic4.jpg" alt="Wild Winter">
+      <img src="assets/images/category-box-img-4.jpg" alt="Wild Winter">
       <div class="category-content">
         <div class="category-title">Wild Winter</div>
         <div class="category-desc">Warm jackets with bold designs for the season.</div>
@@ -130,14 +130,14 @@ $result = mysqli_query($conn, $query);
     </div>
 
     <div class="category-box small">
-      <img src="pic1.jpg" alt="Jackets">
+      <img src="assets/images/category-box-img-5.jpg" alt="Jackets">
       <div class="category-content">
         <div class="category-title">Jackets</div>
         <div class="category-desc">Premium quality jackets with modern looks.</div>
       </div>
     </div>
     <div class="category-box small">
-      <img src="pic6.jpg" alt="watch">
+      <img src="assets/images/category-box-img-6.jpg" alt="watch">
       <div class="category-content">
         <div class="category-title">Jackets</div>
         <div class="category-desc">Premium quality jackets with modern looks.</div>
@@ -181,8 +181,8 @@ $result = mysqli_query($conn, $query);
     <div class="product-grid">
       <div class="product">
         <div class="product-image-container">
-          <img class="product-image1" src="t.jpg" alt="T-Shirt">
-          <img class="product-image-hover1" src="t3.jpg" alt="T-Shirt Hover">
+          <img class="product-image1" src="assets/images/product-image-1.jpg" alt="T-Shirt">
+          <img class="product-image-hover1" src="assets/images/product-image-hover-1.jpg" alt="T-Shirt Hover">
         </div>
         <h3>Casual T-Shirt</h3>
     <?php $row = mysqli_fetch_assoc($result)?>
@@ -202,8 +202,8 @@ $result = mysqli_query($conn, $query);
       
       <div class="product">
         <div class="product-image-container">
-          <img class="product-image1" src="f1.jpg" alt="Shirt">
-          <img class="product-image-hover1" src="f2.jpg" alt="Shirt Hover">
+          <img class="product-image1" src="assets/images/product-image-2.jpg" alt="Shirt">
+          <img class="product-image-hover1" src="assets/images/product-image-hover-2.jpg" alt="Shirt Hover">
         </div>
         <h3>Formal Shirt</h3>
          <?php $row = mysqli_fetch_assoc($result)?>

@@ -10,8 +10,8 @@ $result = mysqli_query($conn, $sql);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Monokart</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="script" href="script.js">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="script" href="assets/js/script.js">
     <style>
         body {
             font-family: Arial, sans-serif;
