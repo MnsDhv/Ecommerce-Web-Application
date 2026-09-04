@@ -223,8 +223,8 @@ $result = mysqli_query($conn, $query);
   
       <div class="product">
         <div class="product-image-container">
-          <img class="product-image1" src="h1.jpg" alt="Jeans">
-          <img class="product-image-hover1" src="h2.jpg" alt="Jeans Hover">
+          <img class="product-image1" src="product-image-3.jpg" alt="Jeans">
+          <img class="product-image-hover1" src="product-image-hover-3.jpg" alt="Jeans Hover">
         </div>
         
         <h3>Denim Jeans</h3>
@@ -244,8 +244,8 @@ $result = mysqli_query($conn, $query);
       </div>
   
       <div class="product">
-        <img src="w2.jpg" alt="Jacket">
-        <img class="product-image-hover" src="w1.jpg" alt="Jeans Hover">
+        <img src="product-image-4.jpg" alt="Jacket">
+        <img class="product-image-hover" src="product-image-hover-4 .jpg" alt="Jeans Hover">
         <h3>Winter Jacket</h3>
         <?php $row = mysqli_fetch_assoc($result)?>
         <div class="product-description">
@@ -263,8 +263,8 @@ $result = mysqli_query($conn, $query);
       </div>
       
       <div class="product">
-        <img src="p2.jpg" alt="Polo Shirt">
-        <img class="product-image-hover" src="p1.jpg" alt="Jeans Hover">
+        <img src="product-image-5.jpg" alt="Polo Shirt">
+        <img class="product-image-hover" src="product-image-hover-5.jpg" alt="Jeans Hover">
         <h3>Polo Shirt</h3>
          <?php $row = mysqli_fetch_assoc($result)?>
         <div class="product-description">
@@ -282,8 +282,8 @@ $result = mysqli_query($conn, $query);
       </div>
       
       <div class="product">
-        <img src="s1.jpg" alt="Shorts">
-        <img class="product-image-hover" src="s2.jpg" alt="Jeans Hover">
+        <img src="product-image-6.jpg" alt="Shorts">
+        <img class="product-image-hover" src="product-image-hover-6.jpg" alt="Jeans Hover">
         <h3>Comfortable Shorts</h3>
         <p>₹399</p>
         <div class="product-description">
