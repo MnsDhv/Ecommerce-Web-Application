@@ -73,6 +73,7 @@ $result = mysqli_query($conn, $query);
   </div>
 
   <!-- Hero Section with Carousel -->
+   <!--this is a merge-branch-conflict-practice-->
 
   <section class="hero" id="hq">
     <h2 class="container">Discover the Latest in Men's Fashion</h2>
