@@ -128,7 +128,7 @@
       if (user) {
         localStorage.setItem("loggedInUser", JSON.stringify(user));
         alert("✅ Login successful!");
-        window.location.href = "index.html"; // Redirect to home page
+        window.location.href = "index.php"; // Redirect to home page
       } else {
         document.getElementById('loginError').innerText = "❌ Invalid email or password.";
       }

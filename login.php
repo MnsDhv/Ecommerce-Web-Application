@@ -1,8 +1,8 @@
 <?php
 include 'db_connect.php';
 
-$username = $_POST['username'];
-$password = $_POST['password'];
+$username = $_POST['username'] ?? '';
+$password = $_POST['password'] ?? '';
 
 $sql = "SELECT * FROM users WHERE username='$username'";
 $result = $conn->query($sql);
