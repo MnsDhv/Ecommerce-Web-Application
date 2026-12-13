@@ -473,13 +473,13 @@ body {
 }
 
 /* Background images */
-.card1 { background-image: url('p1.jpg'); }
-.card2 { background-image: url('p2.jpg'); }
-.card3 { background-image: url('p3.jpg') }
-.card4 { background-image: url('p4.jpg'); }
-.card5 { background-image: url('p5.jpg'); }
-.card6 { background-image: url('p6.jpg'); }
-.card7 { background-image: url('p8.jpg'); }
+.card1 { background-image: url('../images/category-card-img-1.jpg'); }
+.card2 { background-image: url('../images/category-card-img-2.jpg'); }
+.card3 { background-image: url('../images/category-card-img-3.jpg') }
+.card4 { background-image: url('../images/category-card-img-4.jpg'); }
+.card5 { background-image: url('../images/category-card-img-5.jpg'); }
+.card6 { background-image: url('../images/category-card-img-6.jpg'); }
+.card7 { background-image: url('../images/category-card-img-7.jpg'); }
 
 h3 {
   text-align: center;
